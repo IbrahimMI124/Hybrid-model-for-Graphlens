@@ -49,6 +49,28 @@ training-graph rule evidence. It supports validation-only fitting, locked
 evaluation in A–F, and answer-blind prediction on saved base models.
 See the [hybrid method and reproduction guide](docs/HYBRID.md).
 
+## Master research notebook
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Md-Maroof-Hasan/Hybrid-model-for-Graphlens/blob/main/notebooks/GraphLens_Master.ipynb)
+
+Open [GraphLens_Master.ipynb](notebooks/GraphLens_Master.ipynb) on GitHub to read
+the saved results, figures, and bounded model demonstrations. The single
+notebook covers CoDEx-S, ComplEx, AnyBURL, candidate fusion, and experiments A–F.
+
+- **View** is the default. It reads the pinned archival results without
+  training or installing model backends.
+- **Demo** uses one local ComplEx epoch, a two-second AnyBURL snapshot, and a
+  24-fact validation and test prefix to exercise the hybrid workflow.
+- **Benchmark** requires explicit confirmation and compatible model assets.
+  Its optional cohort manifest supports the existing graph-removal and
+  controlled rule-length designs.
+
+The notebook contains full historical standalone results, bounded hybrid
+results, and the missing-asset checklist for full hybrid evaluation. The
+hard-negative comparison is available. Graph-noise performance remains
+unexecuted. Saved outputs were verified with a local Jupyter kernel.
+Google Colab execution remains unverified.
+
 ## Quick checks
 
 From the repository root, with Python and NumPy available:
