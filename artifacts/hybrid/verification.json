@@ -1,0 +1,77 @@
+{
+  "backend_versions": {
+    "PyClause": "0.0.1",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pykeen": "1.11.1",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "torch": "2.15.0+cpu"
+  },
+  "benchmark": {
+    "missing": [
+      "historical ComplEx checkpoint and metadata",
+      "full AnyBURL catalog and mining record"
+    ],
+    "status": "blocked"
+  },
+  "development": {
+    "calibration_triples": 12,
+    "dataset": "CoDEx-S",
+    "eligible_artifacts": {
+      "catalog_sha256": "03bc2a7219639632881e731123a9be572cb8a60c1a0988636ef3e4ea130c5352",
+      "checkpoint_sha256": "b9cb29096f0f303a30a75bfcc7f2191e4a7882c4c3fc9c8df00ccda11ab641e8"
+    },
+    "embedding_epochs": 1,
+    "meta_ranking_queries": 36,
+    "rule_count": 627,
+    "rule_mining_seconds": 2,
+    "scope": "Development verification. The short mining run produced identical combined subsets for the tested D caps.",
+    "selection": "learned",
+    "status": "complete",
+    "symbolic_complete": true,
+    "test_directional_queries": 48,
+    "validation_facts": 24,
+    "verified": [
+      "answer-blind CLI prediction",
+      "all A\u2013F report sections",
+      "verified hard-negative calibration and classification",
+      "one original-versus-targeted B contrast with frozen rules and hybrid parameters",
+      "one cap-1-versus-cap-3 D contrast with fixed constants and hybrid parameters"
+    ]
+  },
+  "noise": {
+    "heldout_collision_failures": 17,
+    "proposals": 18,
+    "status": "unexecuted"
+  },
+  "reference_commit": "37eea335c375c49210a703d7848b31f30cf17ef9",
+  "selector_regression": {
+    "fresh_replay_vs_archived_choice_differences": {
+      "controls": 0,
+      "rule_evidence": 3
+    },
+    "original_source_vs_shared_pipeline_choice_differences": {
+      "controls": 0,
+      "rule_evidence": 0
+    },
+    "queries": 3656,
+    "scope": "Both implementations produced identical choices under the same environment on saved CSV profiles. Archived outcomes are retained."
+  },
+  "tests": {
+    "datasets_enabled": [
+      "CoDEx-S",
+      "CoDEx-M"
+    ],
+    "failed": 0,
+    "passed": 117,
+    "real_backends": [
+      "PyKEEN",
+      "PyClause",
+      "Java AnyBURL"
+    ],
+    "skipped": 0,
+    "subtests_passed": 38
+  }
+}

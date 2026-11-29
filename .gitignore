@@ -48,6 +48,9 @@ artifacts/*
 !artifacts/rule-length-pilot-report/
 !artifacts/next-phase/
 !artifacts/closeout/
+!artifacts/hybrid/
+artifacts/hybrid/*
+!artifacts/hybrid/verification.json
 !artifacts/closeout-codex-m-validation.json
 !artifacts/evidence-intervention/
 !artifacts/removal-replication/

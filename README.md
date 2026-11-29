@@ -42,6 +42,13 @@ setting and retrain both backends for each graph or rule-length variant.
 The [HF compute setup](docs/HUGGINGFACE_JOBS.md) documents the cloud execution
 environment used for the completed Phase 5 cohort. Training jobs require an explicit launch.
 
+## Candidate-level hybrid
+
+The ComplEx–AnyBURL hybrid combines candidate scores, native ranks, and
+training-graph rule evidence. It supports validation-only fitting, locked
+evaluation in A–F, and answer-blind prediction on saved base models.
+See the [hybrid method and reproduction guide](docs/HYBRID.md).
+
 ## Quick checks
 
 From the repository root, with Python and NumPy available:

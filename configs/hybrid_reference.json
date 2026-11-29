@@ -1,0 +1,25 @@
+{
+  "mode": "benchmark",
+  "experiments": "ABCDEF",
+  "complex": {
+    "directory": "runs/next-phase-neural/final/seed-2",
+    "format": "curve",
+    "sha256": "a5fddbf3862448b649dce7207805dd9e34cd0e8c33bf355e98b592dd122be694"
+  },
+  "anyburl": {
+    "file": "runs/next-phase-frozen/mining/rules-60",
+    "mining_record": "runs/next-phase-frozen/mining/training.json",
+    "sha256": "073ef276d54f185f2c9001cc4c4c368616f86d9d0f7b7d8edac07f2d27bff362",
+    "mined_graph_sha256": "06174716084ef88870e109b2f575344b0ed8398814d9e26234a02a1034d110f3",
+    "policy": "fresh",
+    "subset": "all"
+  },
+  "training": {
+    "folds": 4,
+    "hard": 32,
+    "uniform": 32,
+    "alphas": [0.25, 0.5, 0.75, 1.0],
+    "rank_constants": [10.0, 60.0],
+    "strengths": [0.01, 0.1, 1.0]
+  }
+}

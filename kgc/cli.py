@@ -106,11 +106,54 @@ def main(argv=None):
     p.add_argument("--output")
     p.add_argument("--no-plots", action="store_true")
     p.add_argument("--focus", choices=["all", "rule-length"], default="all")
+    hybrid = sub.add_parser("hybrid", help="Fit and evaluate candidate fusion on saved base models")
+    stages = hybrid.add_subparsers(dest="stage", required=True)
+    for stage in ("plan", "fit", "evaluate", "predict"):
+        step = stages.add_parser(stage)
+        if stage != "plan":
+            dataset_args(step)
+        step.add_argument("--config", required=True)
+        if stage != "plan":
+            step.add_argument("--output", required=True, help="Hybrid run directory")
+        if stage == "predict":
+            step.add_argument("--known", required=True)
+            step.add_argument("--relation", required=True)
+            step.add_argument("--direction", choices=("head", "tail"), required=True)
+            step.add_argument("--top", type=int, default=10)
+    step = stages.add_parser("report")
+    step.add_argument("--manifest", required=True)
+    step.add_argument("--output", required=True)
     p = sub.add_parser("doctor")
     p.add_argument("--output", default="artifacts/environment.json")
     args = parser.parse_args(argv)
     try:
-        if args.command == "doctor":
+        if args.command == "hybrid":
+            from .hybrid import workflow
+            if args.stage == "report":
+                from .hybrid.reporting import report
+                record = report(args.manifest, args.output)
+            else:
+                config = workflow.config_for(args.config)
+                if args.stage == "plan":
+                    record = workflow.plan(config)
+                else:
+                    with workflow.operation_lock(args.output):
+                        if args.stage == "fit":
+                            result = workflow.fit(get_dataset(args), config, args.output)
+                            record = {"status": result["status"], "selected": result["selected"],
+                                      "lock": str(Path(args.output) / "hybrid-lock.json")}
+                        elif args.stage == "evaluate":
+                            result = workflow.evaluate(get_dataset(args), config, args.output)
+                            record = {"status": result["status"], "mode": result["mode"], "selected": result["selected"],
+                                      "results": str(Path(args.output) / "hybrid-results.json")}
+                        else:
+                            from .evaluation import ModelQuery
+                            if args.top < 1:
+                                raise ValueError("--top must be positive")
+                            record = workflow.predict(get_dataset(args), config, args.output,
+                                                      ModelQuery(args.known, args.relation, args.direction), args.top)
+            print(json.dumps(record, indent=2, allow_nan=False))
+        elif args.command == "doctor":
             import shutil
             record = {**environment(), "java": shutil.which("java"),
                       "jar_default_present": Path("vendor/AnyBURL-23-1x.jar").is_file()}

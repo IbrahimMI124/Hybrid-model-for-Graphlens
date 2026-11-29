@@ -95,13 +95,13 @@ def rank_prediction(query, prediction, entities, filters):
     exact = prediction.full_ranking
     # A truncated retrieval ranking cannot certify misses after evaluator-side filtering.
     # Display retrieved-list outcomes, never call these full-ranking metrics.
-    hits = {k: int(rank is not None and rank <= k) for k in (1, 10)}
+    hits = {k: int(rank is not None and rank <= k) for k in (1, 3, 10)}
     support_complete = prediction.exhaustive_support or exact
     return {"rank": rank, "score": scores.get(query.answer), "covered": covered,
             "true_returned": returned_true, "ranking_exact": exact,
             "support_complete": support_complete, "returned_count": len(pairs),
             "filtered_returned_count": len(filtered),
-            "hits1": hits[1], "hits10": hits[10],
+            "hits1": hits[1], "hits3": hits[3], "hits10": hits[10],
             "hits_certified": exact or support_complete,
             "reciprocal_rank": (1 / rank) if exact else None,
             "retrieved_reciprocal_rank": (1 / rank) if rank else 0.0,
@@ -155,6 +155,9 @@ def summarize(rows):
             "hits10": sum(r["hits10"] for r in rows) / n,
             "mrr_exact": float(np.mean([r["reciprocal_rank"] for r in rows])) if exact else None,
             "retrieved_rr_proxy": float(np.mean([r["retrieved_reciprocal_rank"] for r in rows])),
+            "hits3": (sum(r["hits3"] for r in rows) / n) if all("hits3" in r for r in rows) else None,
+            "candidate_generation_recall": (sum(r["true_returned"] for r in rows) / n) if certified else None,
+            "returned_target_fraction": sum(r["true_returned"] for r in rows) / n,
             "coverage": len(covered) / n,
             "n_covered": len(covered),
             "covered_hits1": float(np.mean([r["hits1"] for r in covered])) if covered else None,

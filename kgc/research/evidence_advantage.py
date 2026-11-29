@@ -205,14 +205,31 @@ def match_strength(frame, boot):
     return results
 
 
+SELECTOR_NAMES = ("controls", "controls + rule evidence")
+SELECTOR_RULE_CATEGORIES = ["agreement", "general_lead_family", "constants_lead_family"]
+
+
+def selector_columns(name):
+    categorical, numeric = CONTROLS[:2], CONTROLS[2:]
+    if name == SELECTOR_NAMES[1]:
+        categorical += SELECTOR_RULE_CATEGORIES
+        numeric += [f"{family}_{key}" for family in ("all", "general", "constants") for key in
+                    ("score", "margin", "concentration", "log_count", "log_near",
+                     "log_support", "has_candidate")] + list(STRUCTURES)
+    return categorical, numeric
+
+
+def selector_pipeline(name):
+    categorical, numeric = selector_columns(name)
+    preprocessing = ColumnTransformer(
+        [("categories", OneHotEncoder(handle_unknown="ignore"), categorical),
+         ("numbers", StandardScaler(), numeric)])
+    return make_pipeline(preprocessing, LogisticRegression(C=1, max_iter=1000))
+
+
 def selector(valid, test, boot):
-    cat_controls = ["relation", "direction"]
-    cat_rules = ["agreement", "general_lead_family", "constants_lead_family"]
-    symbolic = [f"{name}_{key}" for name in ("all", "general", "constants") for key in
-                ("score", "margin", "concentration", "log_count", "log_near",
-                 "log_support", "has_candidate")] + list(STRUCTURES)
     for frame in (valid, test):
-        frame[cat_rules] = frame[cat_rules].fillna("absent")
+        frame[SELECTOR_RULE_CATEGORIES] = frame[SELECTOR_RULE_CATEGORIES].fillna("absent")
     train_mask = valid.complex_top != valid.all_top
     test_mask = test.complex_top != test.all_top
     validation_inputs = set(zip(valid.known, valid.relation, valid.direction))
@@ -225,14 +242,8 @@ def selector(valid, test, boot):
     live_mask = np.ones(len(test), dtype=bool)
     exclusive = test_y != 0
     selections, probabilities, metrics = {}, {}, []
-    for kind, categories, numbers in (
-        ("controls", cat_controls, CONTROLS[2:]),
-        ("controls + rule evidence", cat_controls + cat_rules, CONTROLS[2:] + symbolic),
-    ):
-        preprocessing = ColumnTransformer(
-            [("categories", OneHotEncoder(handle_unknown="ignore"), categories),
-             ("numbers", StandardScaler(), numbers)])
-        model = make_pipeline(preprocessing, LogisticRegression(C=1, max_iter=1000))
+    for kind in SELECTOR_NAMES:
+        model = selector_pipeline(kind)
         model.fit(train, train_y)
         if not np.array_equal(model.classes_, [-1, 0, 1]):
             raise ValueError("Disagreement requires both exclusive outcomes and both wrong")
