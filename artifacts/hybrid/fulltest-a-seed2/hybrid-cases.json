@@ -1,0 +1,924 @@
+[
+  {
+    "candidates": [
+      {
+        "entity": "Q206832",
+        "leading_rule": {
+          "expression": "P27(X,Q142) <= P20(X,Q90)",
+          "family": "Uc",
+          "length": 1,
+          "predictions": 69,
+          "raw": 0.7681159420289855,
+          "score": 0.7162162162162162,
+          "structure": null,
+          "support": 53
+        },
+        "native_rule_id": 82026,
+        "native_rule_rank": 49,
+        "neural_rank": 119.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.7681159420289855,
+            "count": 20,
+            "length": 1,
+            "support": 53
+          },
+          "general": {
+            "any_strong": true,
+            "confidence": 0.5555555555555556,
+            "count": 22,
+            "length": 3,
+            "support": 120
+          }
+        },
+        "scores": {
+          "embedding": 4.8817949295043945,
+          "hybrid": 0.8143622588701352,
+          "rules": 0.7162162162162162
+        },
+        "training_witness": [
+          [
+            "Q206832",
+            "P20",
+            "Q90"
+          ]
+        ]
+      },
+      {
+        "entity": "Q9364",
+        "leading_rule": {
+          "expression": "P27(X,Q142) <= P119(X,Q272208)",
+          "family": "Uc",
+          "length": 1,
+          "predictions": 16,
+          "raw": 0.8125,
+          "score": 0.6190476190476191,
+          "structure": null,
+          "support": 13
+        },
+        "native_rule_id": 81588,
+        "native_rule_rank": 99,
+        "neural_rank": 110.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.8125,
+            "count": 34,
+            "length": 1,
+            "support": 13
+          },
+          "general": {
+            "any_strong": true,
+            "confidence": 0.5454545454545454,
+            "count": 39,
+            "length": 3,
+            "support": 120
+          }
+        },
+        "scores": {
+          "embedding": 6.668080806732178,
+          "hybrid": 0.8736060574888687,
+          "rules": 0.6190476190476191
+        },
+        "training_witness": [
+          [
+            "Q9364",
+            "P119",
+            "Q272208"
+          ]
+        ]
+      },
+      {
+        "entity": "Q8772",
+        "leading_rule": {
+          "expression": "P27(X,Q142) <= P20(X,Q90)",
+          "family": "Uc",
+          "length": 1,
+          "predictions": 69,
+          "raw": 0.7681159420289855,
+          "score": 0.7162162162162162,
+          "structure": null,
+          "support": 53
+        },
+        "native_rule_id": 82026,
+        "native_rule_rank": 5,
+        "neural_rank": 117.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.7681159420289855,
+            "count": 27,
+            "length": 1,
+            "support": 53
+          },
+          "general": {
+            "any_strong": true,
+            "confidence": 0.5555555555555556,
+            "count": 26,
+            "length": 3,
+            "support": 120
+          }
+        },
+        "scores": {
+          "embedding": 4.986018180847168,
+          "hybrid": 0.819797870797505,
+          "rules": 0.7162162162162162
+        },
+        "training_witness": [
+          [
+            "Q8772",
+            "P20",
+            "Q90"
+          ]
+        ]
+      }
+    ],
+    "direction": "head",
+    "known": "Q142",
+    "outcome": "000",
+    "query_id": "test:0:head",
+    "relation": "P27",
+    "target": "Q206832",
+    "train_only_tops": {
+      "embedding": "Q9364",
+      "hybrid": "Q9364",
+      "rules": "Q8772"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "entity": "Q142",
+        "leading_rule": {
+          "expression": "P27(X,Q142) <= P20(X,Q90)",
+          "family": "Uc",
+          "length": 1,
+          "predictions": 69,
+          "raw": 0.7681159420289855,
+          "score": 0.7162162162162162,
+          "structure": null,
+          "support": 53
+        },
+        "native_rule_id": 82026,
+        "native_rule_rank": 1,
+        "neural_rank": 1.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.7681159420289855,
+            "count": 20,
+            "length": 1,
+            "support": 53
+          },
+          "general": {
+            "any_strong": true,
+            "confidence": 0.5555555555555556,
+            "count": 22,
+            "length": 3,
+            "support": 120
+          },
+          "prior": {
+            "any_strong": false,
+            "confidence": 0.06614077669902912,
+            "count": 1,
+            "length": 0,
+            "support": 109
+          }
+        },
+        "scores": {
+          "embedding": 8.982787132263184,
+          "hybrid": 1.0,
+          "rules": 0.7162162162162162
+        },
+        "training_witness": [
+          [
+            "Q206832",
+            "P20",
+            "Q90"
+          ]
+        ]
+      }
+    ],
+    "direction": "tail",
+    "known": "Q206832",
+    "outcome": "111",
+    "query_id": "test:0:tail",
+    "relation": "P27",
+    "target": "Q142",
+    "train_only_tops": {
+      "embedding": "Q142",
+      "hybrid": "Q142",
+      "rules": "Q142"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "entity": "Q214917",
+        "leading_rule": {
+          "expression": "P106(Q34970,Y) <= P106(Q47243,Y)",
+          "family": "Uc",
+          "length": 1,
+          "predictions": 7,
+          "raw": 0.7142857142857143,
+          "score": 0.4166666666666667,
+          "structure": null,
+          "support": 5
+        },
+        "native_rule_id": 19052,
+        "native_rule_rank": 15,
+        "neural_rank": 8.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.7142857142857143,
+            "count": 58,
+            "length": 1,
+            "support": 5
+          },
+          "general": {
+            "any_strong": false,
+            "confidence": 0.33259749816041206,
+            "count": 9,
+            "length": 2,
+            "support": 452
+          },
+          "prior": {
+            "any_strong": false,
+            "confidence": 0.013925664411101305,
+            "count": 1,
+            "length": 0,
+            "support": 142
+          }
+        },
+        "scores": {
+          "embedding": 5.8218159675598145,
+          "hybrid": 0.6634871726258392,
+          "rules": 0.4166666666666667
+        },
+        "training_witness": [
+          [
+            "Q47243",
+            "P106",
+            "Q214917"
+          ]
+        ]
+      },
+      {
+        "entity": "Q33999",
+        "leading_rule": {
+          "expression": "P106(X,Q33999) <= P106(X,Q28389)",
+          "family": "Uc",
+          "length": 1,
+          "predictions": 313,
+          "raw": 0.5463258785942492,
+          "score": 0.5377358490566038,
+          "structure": null,
+          "support": 171
+        },
+        "native_rule_id": 304497,
+        "native_rule_rank": 4,
+        "neural_rank": 17.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.5463258785942492,
+            "count": 38,
+            "length": 1,
+            "support": 171
+          },
+          "general": {
+            "any_strong": false,
+            "confidence": 0.33259749816041206,
+            "count": 8,
+            "length": 2,
+            "support": 452
+          },
+          "prior": {
+            "any_strong": false,
+            "confidence": 0.05472197705207414,
+            "count": 1,
+            "length": 0,
+            "support": 558
+          }
+        },
+        "scores": {
+          "embedding": 3.9731953144073486,
+          "hybrid": 0.5897616308833674,
+          "rules": 0.5377358490566038
+        },
+        "training_witness": [
+          [
+            "Q34970",
+            "P106",
+            "Q28389"
+          ]
+        ]
+      },
+      {
+        "entity": "Q1930187",
+        "leading_rule": {
+          "expression": "P106(Q34970,Y) <= P106(Q312407,Y)",
+          "family": "Uc",
+          "length": 1,
+          "predictions": 7,
+          "raw": 0.8571428571428571,
+          "score": 0.5,
+          "structure": null,
+          "support": 6
+        },
+        "native_rule_id": 326091,
+        "native_rule_rank": 6,
+        "neural_rank": 10.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.8571428571428571,
+            "count": 65,
+            "length": 1,
+            "support": 6
+          },
+          "general": {
+            "any_strong": false,
+            "confidence": 0.33259749816041206,
+            "count": 11,
+            "length": 2,
+            "support": 452
+          },
+          "prior": {
+            "any_strong": false,
+            "confidence": 0.020986564675885066,
+            "count": 1,
+            "length": 0,
+            "support": 214
+          }
+        },
+        "scores": {
+          "embedding": 5.447994232177734,
+          "hybrid": 0.6658576140007905,
+          "rules": 0.5
+        },
+        "training_witness": [
+          [
+            "Q312407",
+            "P106",
+            "Q1930187"
+          ]
+        ]
+      }
+    ],
+    "direction": "tail",
+    "known": "Q34970",
+    "outcome": "100",
+    "query_id": "test:6:tail",
+    "relation": "P106",
+    "target": "Q214917",
+    "train_only_tops": {
+      "embedding": "Q214917",
+      "hybrid": "Q1930187",
+      "rules": "Q33999"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "entity": "Q210172",
+        "leading_rule": {
+          "expression": "P264(X,Y) <= P3373(A,X), P451(A,B), P264(B,Y)",
+          "family": "B",
+          "length": 3,
+          "predictions": 24,
+          "raw": 0.4583333333333333,
+          "score": 0.3793103448275862,
+          "structure": "three-hop composition",
+          "support": 11
+        },
+        "native_rule_id": 397323,
+        "native_rule_rank": 3,
+        "neural_rank": 17.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": false,
+            "confidence": 0.35714285714285715,
+            "count": 26,
+            "length": 1,
+            "support": 5
+          },
+          "general": {
+            "any_strong": false,
+            "confidence": 0.4583333333333333,
+            "count": 19,
+            "length": 3,
+            "support": 11
+          }
+        },
+        "scores": {
+          "embedding": 5.967672348022461,
+          "hybrid": 0.7750631255027667,
+          "rules": 0.3793103448275862
+        },
+        "training_witness": [
+          [
+            "Q201656",
+            "P3373",
+            "Q210172"
+          ],
+          [
+            "Q201656",
+            "P451",
+            "Q83287"
+          ],
+          [
+            "Q83287",
+            "P264",
+            "Q387539"
+          ]
+        ]
+      },
+      {
+        "entity": "Q4235",
+        "leading_rule": {
+          "expression": "P264(X,Y) <= P451(A,X), P3373(A,B), P264(B,Y)",
+          "family": "B",
+          "length": 3,
+          "predictions": 30,
+          "raw": 0.36666666666666664,
+          "score": 0.3142857142857143,
+          "structure": "three-hop composition",
+          "support": 11
+        },
+        "native_rule_id": 305370,
+        "native_rule_rank": 9,
+        "neural_rank": 14.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": false,
+            "confidence": 0.35714285714285715,
+            "count": 24,
+            "length": 1,
+            "support": 5
+          },
+          "general": {
+            "any_strong": false,
+            "confidence": 0.36666666666666664,
+            "count": 16,
+            "length": 3,
+            "support": 11
+          }
+        },
+        "scores": {
+          "embedding": 6.231161117553711,
+          "hybrid": 0.7453768170425428,
+          "rules": 0.3142857142857143
+        },
+        "training_witness": [
+          [
+            "Q201656",
+            "P451",
+            "Q4235"
+          ],
+          [
+            "Q201656",
+            "P3373",
+            "Q191088"
+          ],
+          [
+            "Q191088",
+            "P264",
+            "Q387539"
+          ]
+        ]
+      }
+    ],
+    "direction": "head",
+    "known": "Q387539",
+    "outcome": "011",
+    "query_id": "test:12:head",
+    "relation": "P264",
+    "target": "Q210172",
+    "train_only_tops": {
+      "embedding": "Q4235",
+      "hybrid": "Q210172",
+      "rules": "Q210172"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "entity": "Q225",
+        "leading_rule": {
+          "expression": "P530(X,Y) <= P530(Y,X)",
+          "family": "B",
+          "length": 1,
+          "predictions": 1762,
+          "raw": 0.8694665153234961,
+          "score": 0.8670062252405206,
+          "structure": "symmetry",
+          "support": 1532
+        },
+        "native_rule_id": 142660,
+        "native_rule_rank": 63,
+        "neural_rank": 71.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.8955223880597015,
+            "count": 186,
+            "length": 1,
+            "support": 60
+          },
+          "general": {
+            "any_strong": true,
+            "confidence": 0.8694665153234961,
+            "count": 25,
+            "length": 1,
+            "support": 1532
+          }
+        },
+        "scores": {
+          "embedding": 5.782054901123047,
+          "hybrid": 0.845503272582107,
+          "rules": 0.8670062252405206
+        },
+        "training_witness": [
+          [
+            "Q252",
+            "P530",
+            "Q225"
+          ]
+        ]
+      },
+      {
+        "entity": "Q298",
+        "leading_rule": {
+          "expression": "P530(X,Y) <= P530(Y,X)",
+          "family": "B",
+          "length": 1,
+          "predictions": 1762,
+          "raw": 0.8694665153234961,
+          "score": 0.8670062252405206,
+          "structure": "symmetry",
+          "support": 1532
+        },
+        "native_rule_id": 142660,
+        "native_rule_rank": 52,
+        "neural_rank": 67.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.8955223880597015,
+            "count": 243,
+            "length": 1,
+            "support": 60
+          },
+          "general": {
+            "any_strong": true,
+            "confidence": 0.8694665153234961,
+            "count": 31,
+            "length": 1,
+            "support": 1532
+          }
+        },
+        "scores": {
+          "embedding": 6.8936872482299805,
+          "hybrid": 0.9072020744806886,
+          "rules": 0.8670062252405206
+        },
+        "training_witness": [
+          [
+            "Q252",
+            "P530",
+            "Q298"
+          ]
+        ]
+      },
+      {
+        "entity": "Q39",
+        "leading_rule": {
+          "expression": "P530(X,Y) <= P530(Y,X)",
+          "family": "B",
+          "length": 1,
+          "predictions": 1762,
+          "raw": 0.8694665153234961,
+          "score": 0.8670062252405206,
+          "structure": "symmetry",
+          "support": 1532
+        },
+        "native_rule_id": 142660,
+        "native_rule_rank": 37,
+        "neural_rank": 70.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.8955223880597015,
+            "count": 250,
+            "length": 1,
+            "support": 60
+          },
+          "general": {
+            "any_strong": true,
+            "confidence": 0.8694665153234961,
+            "count": 34,
+            "length": 1,
+            "support": 1532
+          }
+        },
+        "scores": {
+          "embedding": 6.42000675201416,
+          "hybrid": 0.8809114405536513,
+          "rules": 0.8670062252405206
+        },
+        "training_witness": [
+          [
+            "Q252",
+            "P530",
+            "Q39"
+          ]
+        ]
+      }
+    ],
+    "direction": "head",
+    "known": "Q252",
+    "outcome": "101",
+    "query_id": "test:17:head",
+    "relation": "P530",
+    "target": "Q225",
+    "train_only_tops": {
+      "embedding": "Q298",
+      "hybrid": "Q298",
+      "rules": "Q39"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "entity": "Q252",
+        "leading_rule": {
+          "expression": "P530(X,Y) <= P530(Y,X)",
+          "family": "B",
+          "length": 1,
+          "predictions": 1762,
+          "raw": 0.8694665153234961,
+          "score": 0.8670062252405206,
+          "structure": "symmetry",
+          "support": 1532
+        },
+        "native_rule_id": 142660,
+        "native_rule_rank": 7,
+        "neural_rank": 21.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.8955223880597015,
+            "count": 186,
+            "length": 1,
+            "support": 60
+          },
+          "general": {
+            "any_strong": true,
+            "confidence": 0.8694665153234961,
+            "count": 25,
+            "length": 1,
+            "support": 1532
+          }
+        },
+        "scores": {
+          "embedding": 6.09754753112793,
+          "hybrid": 0.8673638294506476,
+          "rules": 0.8670062252405206
+        },
+        "training_witness": [
+          [
+            "Q252",
+            "P530",
+            "Q225"
+          ]
+        ]
+      },
+      {
+        "entity": "Q230",
+        "leading_rule": {
+          "expression": "P530(X,Y) <= P530(Y,X)",
+          "family": "B",
+          "length": 1,
+          "predictions": 1762,
+          "raw": 0.8694665153234961,
+          "score": 0.8670062252405206,
+          "structure": "symmetry",
+          "support": 1532
+        },
+        "native_rule_id": 142660,
+        "native_rule_rank": 9,
+        "neural_rank": 19.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.8681318681318682,
+            "count": 195,
+            "length": 1,
+            "support": 79
+          },
+          "general": {
+            "any_strong": true,
+            "confidence": 0.8694665153234961,
+            "count": 26,
+            "length": 1,
+            "support": 1532
+          }
+        },
+        "scores": {
+          "embedding": 6.525913238525391,
+          "hybrid": 0.8929913950181078,
+          "rules": 0.8670062252405206
+        },
+        "training_witness": [
+          [
+            "Q230",
+            "P530",
+            "Q225"
+          ]
+        ]
+      }
+    ],
+    "direction": "tail",
+    "known": "Q225",
+    "outcome": "010",
+    "query_id": "test:17:tail",
+    "relation": "P530",
+    "target": "Q252",
+    "train_only_tops": {
+      "embedding": "Q230",
+      "hybrid": "Q230",
+      "rules": "Q252"
+    }
+  },
+  {
+    "candidates": [
+      {
+        "entity": "Q10798782",
+        "leading_rule": {
+          "expression": "P106(X,Q10798782) <= P106(X,Q2405480)",
+          "family": "Uc",
+          "length": 1,
+          "predictions": 154,
+          "raw": 0.7142857142857143,
+          "score": 0.6918238993710691,
+          "structure": null,
+          "support": 110
+        },
+        "native_rule_id": 153232,
+        "native_rule_rank": 5,
+        "neural_rank": 10.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.7142857142857143,
+            "count": 97,
+            "length": 1,
+            "support": 110
+          },
+          "general": {
+            "any_strong": false,
+            "confidence": 0.273,
+            "count": 9,
+            "length": 3,
+            "support": 546
+          },
+          "prior": {
+            "any_strong": false,
+            "confidence": 0.029714621947631657,
+            "count": 1,
+            "length": 0,
+            "support": 303
+          }
+        },
+        "scores": {
+          "embedding": 6.273498058319092,
+          "hybrid": 0.7709904351048715,
+          "rules": 0.6918238993710691
+        },
+        "training_witness": [
+          [
+            "Q202449",
+            "P106",
+            "Q2405480"
+          ]
+        ]
+      },
+      {
+        "entity": "Q36834",
+        "leading_rule": {
+          "expression": "P106(X,Q36834) <= P106(X,Q158852)",
+          "family": "Uc",
+          "length": 1,
+          "predictions": 49,
+          "raw": 0.7551020408163265,
+          "score": 0.6851851851851852,
+          "structure": null,
+          "support": 37
+        },
+        "native_rule_id": 146970,
+        "native_rule_rank": 6,
+        "neural_rank": 9.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.7551020408163265,
+            "count": 82,
+            "length": 1,
+            "support": 37
+          },
+          "general": {
+            "any_strong": false,
+            "confidence": 0.273,
+            "count": 10,
+            "length": 3,
+            "support": 546
+          },
+          "prior": {
+            "any_strong": false,
+            "confidence": 0.04050210846327351,
+            "count": 1,
+            "length": 0,
+            "support": 413
+          }
+        },
+        "scores": {
+          "embedding": 6.29749870300293,
+          "hybrid": 0.7703690803785788,
+          "rules": 0.6851851851851852
+        },
+        "training_witness": [
+          [
+            "Q202449",
+            "P106",
+            "Q158852"
+          ]
+        ]
+      },
+      {
+        "entity": "Q28389",
+        "leading_rule": {
+          "expression": "P106(X,Q28389) <= P106(X,Q245068)",
+          "family": "Uc",
+          "length": 1,
+          "predictions": 69,
+          "raw": 0.782608695652174,
+          "score": 0.7297297297297297,
+          "structure": null,
+          "support": 54
+        },
+        "native_rule_id": 416021,
+        "native_rule_rank": 4,
+        "neural_rank": 12.0,
+        "rule_evidence": {
+          "constant": {
+            "any_strong": true,
+            "confidence": 0.782608695652174,
+            "count": 75,
+            "length": 1,
+            "support": 54
+          },
+          "general": {
+            "any_strong": false,
+            "confidence": 0.273,
+            "count": 8,
+            "length": 3,
+            "support": 546
+          },
+          "prior": {
+            "any_strong": false,
+            "confidence": 0.030695302539962735,
+            "count": 1,
+            "length": 0,
+            "support": 313
+          }
+        },
+        "scores": {
+          "embedding": 5.8516340255737305,
+          "hybrid": 0.7586121157616302,
+          "rules": 0.7297297297297297
+        },
+        "training_witness": [
+          [
+            "Q202449",
+            "P106",
+            "Q245068"
+          ]
+        ]
+      }
+    ],
+    "direction": "tail",
+    "known": "Q202449",
+    "outcome": "001",
+    "query_id": "test:122:tail",
+    "relation": "P106",
+    "target": "Q10798782",
+    "train_only_tops": {
+      "embedding": "Q36834",
+      "hybrid": "Q10798782",
+      "rules": "Q28389"
+    }
+  }
+]

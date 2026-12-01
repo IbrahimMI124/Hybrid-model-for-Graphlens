@@ -51,6 +51,7 @@ artifacts/*
 !artifacts/hybrid/
 artifacts/hybrid/*
 !artifacts/hybrid/verification.json
+!artifacts/hybrid/fulltest-a-seed2/
 !artifacts/closeout-codex-m-validation.json
 !artifacts/evidence-intervention/
 !artifacts/removal-replication/

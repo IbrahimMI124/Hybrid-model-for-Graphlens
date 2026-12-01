@@ -48,6 +48,10 @@ The ComplEx–AnyBURL hybrid combines candidate scores, native ranks, and
 training-graph rule evidence. It supports validation-only fitting, locked
 evaluation in A–F, and answer-blind prediction on saved base models.
 See the [hybrid method and reproduction guide](docs/HYBRID.md).
+See the [new full-test Experiment A hybrid result](artifacts/hybrid/fulltest-a-seed2/report.md)
+for a validation-selected comparison using the saved seed-2 ComplEx checkpoint
+and AnyBURL catalog on all 3,656 directional CoDEx-S test queries. This
+exploratory run is separate from the notebook DEMO.
 
 ## Master research notebook
 
